@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex009 em site</title>
+</head>
+<body>
+    <h1>De qual país você é?</h1>
+    País de origem: <input type="text" name="txtp" id="txtp">
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res">
+
+    </div>
+
+    <script>
+        function verificar(){
+            var txtp = document.getElementById('txtp')
+            var país = txtp.value.trim().toLowerCase()
+            var res= document.getElementById('res')
+
+            if (país === 'brasil'){
+                res.innerHTML = '<p>Você é <strong>Brasileiro</strong>!</p>'
+            }else{
+                res.innerHTML = '<p>Você é <strong>estrangeiro</strong>!</p>'
+            }
+        }
+        
+    </script>
+</body>
+</html>
