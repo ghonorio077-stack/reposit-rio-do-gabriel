@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 desafios de lógica com JavaScript</title>
+    <style>
+        body {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 24px;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #222;
+        }
+
+        h1 {
+            line-height: 1.2;
+        }
+
+        li {
+            margin-bottom: 20px;
+        }
+
+        .conceito {
+            color: #a7a6a6;
+            font-size: 0.9rem;
+        }
+
+        .solucao summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        pre {
+            overflow-x: auto;
+            padding: 12px;
+            background: #080505;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>10 desafios simples de lógica com JavaScript</h1>
+        <p>Resolva os desafios no seu arquivo JavaScript. Use <code>prompt()</code> para receber dados e <code>console.log()</code> para mostrar os resultados.</p>
+        <p>Tente resolver por conta própria antes de pesquisar as respostas. Para os desafios com números, lembre-se de converter o texto recebido em número.</p>
+    </header>
+
+    <main>
+        <ol>
+            <li>
+                <h2>Saudação</h2>
+                <p>Peça o nome da pessoa e mostre uma mensagem de boas-vindas usando esse nome.</p>
+                <p class="conceito">Pratique: entrada de dados e texto.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const nome = prompt("Qual é o seu nome?");
+console.log(`Olá, ${nome}! Seja bem-vindo(a)!`);</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Soma de dois números</h2>
+                <p>Peça dois números, some-os e mostre o resultado.</p>
+                <p class="conceito">Pratique: variáveis e operações matemáticas.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numero1 = Number(prompt("Digite o primeiro número:"));
+const numero2 = Number(prompt("Digite o segundo número:"));
+const soma = numero1 + numero2;
+
+console.log(`A soma é ${soma}.`);</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Par ou ímpar</h2>
+                <p>Peça um número inteiro e informe se ele é par ou ímpar.</p>
+                <p class="conceito">Pratique: condição e resto da divisão.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numero = Number(prompt("Digite um número inteiro:"));
+
+if (numero % 2 === 0) {
+    console.log("O número é par.");
+} else {
+    console.log("O número é ímpar.");
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Positivo, negativo ou zero</h2>
+                <p>Peça um número e diga se ele é positivo, negativo ou igual a zero.</p>
+                <p class="conceito">Pratique: condições.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numero = Number(prompt("Digite um número:"));
+
+if (numero &gt; 0) {
+    console.log("O número é positivo.");
+} else if (numero &lt; 0) {
+    console.log("O número é negativo.");
+} else {
+    console.log("O número é zero.");
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Qual é o maior?</h2>
+                <p>Peça dois números e informe qual é o maior. Avise também se forem iguais.</p>
+                <p class="conceito">Pratique: condições e comparação.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numero1 = Number(prompt("Digite o primeiro número:"));
+const numero2 = Number(prompt("Digite o segundo número:"));
+
+if (numero1 &gt; numero2) {
+    console.log(`${numero1} é o maior.`);
+} else if (numero2 &gt; numero1) {
+    console.log(`${numero2} é o maior.`);
+} else {
+    console.log("Os números são iguais.");
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Média e aprovação</h2>
+                <p>Peça três notas, calcule a média e informe se a pessoa foi aprovada (média maior ou igual a 7) ou precisa melhorar.</p>
+                <p class="conceito">Pratique: operações e condições.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const nota1 = Number(prompt("Digite a primeira nota:"));
+const nota2 = Number(prompt("Digite a segunda nota:"));
+const nota3 = Number(prompt("Digite a terceira nota:"));
+const media = (nota1 + nota2 + nota3) / 3;
+
+console.log(`Média: ${media.toFixed(1)}`);
+
+if (media &gt;= 7) {
+    console.log("Aprovado(a)!");
+} else {
+    console.log("Precisa melhorar.");
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Tabuada</h2>
+                <p>Peça um número e mostre a tabuada dele, do 1 ao 10.</p>
+                <p class="conceito">Pratique: repetição e multiplicação.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numero = Number(prompt("Digite um número:"));
+
+for (let multiplicador = 1; multiplicador &lt;= 10; multiplicador++) {
+    console.log(`${numero} x ${multiplicador} = ${numero * multiplicador}`);
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Soma de 1 até N</h2>
+                <p>Peça um número inteiro positivo N e calcule a soma de todos os números de 1 até N. Por exemplo, para N igual a 4, some 1 + 2 + 3 + 4.</p>
+                <p class="conceito">Pratique: repetição e acumulador.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const limite = Number(prompt("Digite um número inteiro positivo:"));
+let soma = 0;
+
+for (let numero = 1; numero &lt;= limite; numero++) {
+    soma += numero;
+}
+
+console.log(`A soma de 1 até ${limite} é ${soma}.`);</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Contagem regressiva</h2>
+                <p>Peça um número inteiro positivo e mostre uma contagem regressiva até 0.</p>
+                <p class="conceito">Pratique: repetição e decremento.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const inicio = Number(prompt("Começar a contagem em qual número?"));
+
+for (let numero = inicio; numero &gt;= 0; numero--) {
+    console.log(numero);
+}</code></pre>
+                </details>
+            </li>
+            <li>
+                <h2>Adivinhe o número</h2>
+                <p>Escolha um número secreto entre 1 e 10. Peça palpites até a pessoa acertar. A cada tentativa errada, diga se o número secreto é maior ou menor que o palpite.</p>
+                <p class="conceito">Pratique: repetição e condições.</p>
+                <details class="solucao">
+                    <summary>Ver solução</summary>
+                    <pre><code>const numeroSecreto = Math.floor(Math.random() * 10) + 1;
+let palpite = Number(prompt("Adivinhe um número de 1 a 10:"));
+
+while (palpite !== numeroSecreto) {
+    if (palpite &lt; numeroSecreto) {
+        console.log("O número secreto é maior.");
+    } else {
+        console.log("O número secreto é menor.");
+    }
+
+    palpite = Number(prompt("Tente novamente:"));
+}
+
+console.log("Acertou!");</code></pre>
+                </details>
+            </li>
+        </ol>
+    </main>
+</body>
+
+<script src="pratica.js"></script>
+
+</html>
