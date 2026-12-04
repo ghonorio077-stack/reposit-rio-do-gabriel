@@ -6,13 +6,18 @@
     <title>10 desafios de lógica com JavaScript</title>
     <style>
         body {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 24px;
+            margin: 0;
+            padding: 0;
             color: white;
             font-family: Arial, sans-serif;
             line-height: 1.6;
-            background-color: #222;
+            background-color: #424242;
+        }
+
+        header, main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 24px;
         }
 
         h1 {
@@ -21,10 +26,14 @@
 
         li {
             margin-bottom: 20px;
+            background-color: rgb(155, 160, 160);
+            border-radius: 8px;
+            padding-left: 10px;
+            padding-bottom: 10px;
         }
 
         .conceito {
-            color: #a7a6a6;
+            color: #000000;
             font-size: 0.9rem;
         }
 
@@ -43,6 +52,26 @@
             min-height: 1.5em;
             white-space: pre-wrap;
         }
+
+        li.concluido h2::before {
+            content: "✅ ";
+        }
+
+        .botao-conclusao {
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+
+        .botao-conclusao:hover{
+            color: green;
+            transition: .5s;
+        }
+
+        footer{
+            background-color: #000000;
+            text-align: center;
+            padding: 12px;
+        }
     </style>
 </head>
 <body>
@@ -60,6 +89,7 @@
         <ol>
             <li>
                 <h2>Saudação</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="1" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça o nome da pessoa e mostre uma mensagem de boas-vindas usando esse nome.</p>
                 <p class="conceito">Pratique: entrada de dados e texto.</p>
                 <details class="solucao">
@@ -70,6 +100,7 @@ document.getElementById("resultado").textContent = `Olá, ${nome}! Seja bem-vind
             </li>
             <li>
                 <h2>Soma de dois números</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="2" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça dois números, some-os e mostre o resultado.</p>
                 <p class="conceito">Pratique: variáveis e operações matemáticas.</p>
                 <details class="solucao">
@@ -83,6 +114,7 @@ document.getElementById("resultado").textContent = `A soma é ${soma}.`;</code><
             </li>
             <li>
                 <h2>Par ou ímpar</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="3" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça um número inteiro e informe se ele é par ou ímpar.</p>
                 <p class="conceito">Pratique: condição e resto da divisão.</p>
                 <details class="solucao">
@@ -98,6 +130,7 @@ if (numero % 2 === 0) {
             </li>
             <li>
                 <h2>Positivo, negativo ou zero</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="4" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça um número e diga se ele é positivo, negativo ou igual a zero.</p>
                 <p class="conceito">Pratique: condições.</p>
                 <details class="solucao">
@@ -115,6 +148,7 @@ if (numero &gt; 0) {
             </li>
             <li>
                 <h2>Qual é o maior?</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="5" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça dois números e informe qual é o maior. Avise também se forem iguais.</p>
                 <p class="conceito">Pratique: condições e comparação.</p>
                 <details class="solucao">
@@ -133,6 +167,7 @@ if (numero1 &gt; numero2) {
             </li>
             <li>
                 <h2>Média e aprovação</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="6" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça três notas, calcule a média e informe se a pessoa foi aprovada (média maior ou igual a 7) ou precisa melhorar.</p>
                 <p class="conceito">Pratique: operações e condições.</p>
                 <details class="solucao">
@@ -153,6 +188,7 @@ if (media &gt;= 7) {
             </li>
             <li>
                 <h2>Tabuada</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="7" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça um número e mostre a tabuada dele, do 1 ao 10.</p>
                 <p class="conceito">Pratique: repetição e multiplicação.</p>
                 <details class="solucao">
@@ -166,6 +202,7 @@ for (var multiplicador = 1; multiplicador &lt;= 10; multiplicador++) {
             </li>
             <li>
                 <h2>Soma de 1 até N</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="8" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça um número inteiro positivo N e calcule a soma de todos os números de 1 até N. Por exemplo, para N igual a 4, some 1 + 2 + 3 + 4.</p>
                 <p class="conceito">Pratique: repetição e acumulador.</p>
                 <details class="solucao">
@@ -182,6 +219,7 @@ document.getElementById("resultado").textContent = `A soma de 1 até ${limite} �
             </li>
             <li>
                 <h2>Contagem regressiva</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="9" aria-pressed="false">Marcar como concluído</button>
                 <p>Peça um número inteiro positivo e mostre uma contagem regressiva até 0.</p>
                 <p class="conceito">Pratique: repetição e decremento.</p>
                 <details class="solucao">
@@ -195,6 +233,7 @@ for (var numero = inicio; numero &gt;= 0; numero--) {
             </li>
             <li>
                 <h2>Adivinhe o número</h2>
+                <button class="botao-conclusao" type="button" data-exercicio="10" aria-pressed="false">Marcar como concluído</button>
                 <p>Escolha um número secreto entre 1 e 10. Peça palpites até a pessoa acertar. A cada tentativa errada, diga se o número secreto é maior ou menor que o palpite.</p>
                 <p class="conceito">Pratique: repetição e condições.</p>
                 <details class="solucao">
@@ -215,7 +254,12 @@ document.getElementById("resultado").textContent = "Acertou!";</code></pre>
             </li>
         </ol>
     </main>
-    <script src="pratica.js"></script>
-</body>
 
+    <footer><p>Feito por Gabriel Honório(Não completamente)</p></footer>
+
+    <script src="progresso.js"></script>
+    <script src="pratica.js"></script>
+
+
+</body>
 </html>
