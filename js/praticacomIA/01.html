@@ -38,16 +38,25 @@
             padding: 12px;
             background: #080505;
         }
+
+        #resultado {
+            min-height: 1.5em;
+            white-space: pre-wrap;
+        }
     </style>
 </head>
 <body>
     <header>
         <h1>10 desafios simples de lógica com JavaScript</h1>
-        <p>Resolva os desafios no seu arquivo JavaScript. Use <code>prompt()</code> para receber dados e <code>console.log()</code> para mostrar os resultados.</p>
-        <p>Tente resolver por conta própria antes de pesquisar as respostas. Para os desafios com números, lembre-se de converter o texto recebido em número.</p>
+        <p>Resolva os desafios no arquivo <code>pratica.js</code>. Use <code>prompt()</code> para receber dados e <code>document.getElementById("resultado").textContent</code> para exibir os resultados nesta página.</p>
+        <p>Tente resolver por conta própria antes de pesquisar as respostas. Para os desafios com números, lembre-se de converter o texto recebido em número. Os exemplos usam <code>var</code>, como você já conhece; mais adiante, você pode aprender <code>let</code> e <code>const</code>.</p>
     </header>
 
     <main>
+        <section>
+            <h2>Resultado do exercício</h2>
+            <pre id="resultado" aria-live="polite"></pre>
+        </section>
         <ol>
             <li>
                 <h2>Saudação</h2>
@@ -55,8 +64,8 @@
                 <p class="conceito">Pratique: entrada de dados e texto.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const nome = prompt("Qual é o seu nome?");
-console.log(`Olá, ${nome}! Seja bem-vindo(a)!`);</code></pre>
+                    <pre><code>var nome = prompt("Qual é o seu nome?");
+document.getElementById("resultado").textContent = `Olá, ${nome}! Seja bem-vindo(a)!`;</code></pre>
                 </details>
             </li>
             <li>
@@ -65,11 +74,11 @@ console.log(`Olá, ${nome}! Seja bem-vindo(a)!`);</code></pre>
                 <p class="conceito">Pratique: variáveis e operações matemáticas.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numero1 = Number(prompt("Digite o primeiro número:"));
-const numero2 = Number(prompt("Digite o segundo número:"));
-const soma = numero1 + numero2;
+                    <pre><code>var numero1 = Number(prompt("Digite o primeiro número:"));
+var numero2 = Number(prompt("Digite o segundo número:"));
+var soma = numero1 + numero2;
 
-console.log(`A soma é ${soma}.`);</code></pre>
+document.getElementById("resultado").textContent = `A soma é ${soma}.`;</code></pre>
                 </details>
             </li>
             <li>
@@ -78,12 +87,12 @@ console.log(`A soma é ${soma}.`);</code></pre>
                 <p class="conceito">Pratique: condição e resto da divisão.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numero = Number(prompt("Digite um número inteiro:"));
+                    <pre><code>var numero = Number(prompt("Digite um número inteiro:"));
 
 if (numero % 2 === 0) {
-    console.log("O número é par.");
+    document.getElementById("resultado").textContent = "O número é par.";
 } else {
-    console.log("O número é ímpar.");
+    document.getElementById("resultado").textContent = "O número é ímpar.";
 }</code></pre>
                 </details>
             </li>
@@ -93,14 +102,14 @@ if (numero % 2 === 0) {
                 <p class="conceito">Pratique: condições.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numero = Number(prompt("Digite um número:"));
+                    <pre><code>var numero = Number(prompt("Digite um número:"));
 
 if (numero &gt; 0) {
-    console.log("O número é positivo.");
+    document.getElementById("resultado").textContent = "O número é positivo.";
 } else if (numero &lt; 0) {
-    console.log("O número é negativo.");
+    document.getElementById("resultado").textContent = "O número é negativo.";
 } else {
-    console.log("O número é zero.");
+    document.getElementById("resultado").textContent = "O número é zero.";
 }</code></pre>
                 </details>
             </li>
@@ -110,15 +119,15 @@ if (numero &gt; 0) {
                 <p class="conceito">Pratique: condições e comparação.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numero1 = Number(prompt("Digite o primeiro número:"));
-const numero2 = Number(prompt("Digite o segundo número:"));
+                    <pre><code>var numero1 = Number(prompt("Digite o primeiro número:"));
+var numero2 = Number(prompt("Digite o segundo número:"));
 
 if (numero1 &gt; numero2) {
-    console.log(`${numero1} é o maior.`);
+    document.getElementById("resultado").textContent = `${numero1} é o maior.`;
 } else if (numero2 &gt; numero1) {
-    console.log(`${numero2} é o maior.`);
+    document.getElementById("resultado").textContent = `${numero2} é o maior.`;
 } else {
-    console.log("Os números são iguais.");
+    document.getElementById("resultado").textContent = "Os números são iguais.";
 }</code></pre>
                 </details>
             </li>
@@ -128,17 +137,17 @@ if (numero1 &gt; numero2) {
                 <p class="conceito">Pratique: operações e condições.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const nota1 = Number(prompt("Digite a primeira nota:"));
-const nota2 = Number(prompt("Digite a segunda nota:"));
-const nota3 = Number(prompt("Digite a terceira nota:"));
-const media = (nota1 + nota2 + nota3) / 3;
+                    <pre><code>var nota1 = Number(prompt("Digite a primeira nota:"));
+var nota2 = Number(prompt("Digite a segunda nota:"));
+var nota3 = Number(prompt("Digite a terceira nota:"));
+var media = (nota1 + nota2 + nota3) / 3;
 
-console.log(`Média: ${media.toFixed(1)}`);
+document.getElementById("resultado").textContent = `Média: ${media.toFixed(1)}`;
 
 if (media &gt;= 7) {
-    console.log("Aprovado(a)!");
+    document.getElementById("resultado").textContent += "\nAprovado(a)!";
 } else {
-    console.log("Precisa melhorar.");
+    document.getElementById("resultado").textContent += "\nPrecisa melhorar.";
 }</code></pre>
                 </details>
             </li>
@@ -148,10 +157,10 @@ if (media &gt;= 7) {
                 <p class="conceito">Pratique: repetição e multiplicação.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numero = Number(prompt("Digite um número:"));
+                    <pre><code>var numero = Number(prompt("Digite um número:"));
 
-for (let multiplicador = 1; multiplicador &lt;= 10; multiplicador++) {
-    console.log(`${numero} x ${multiplicador} = ${numero * multiplicador}`);
+for (var multiplicador = 1; multiplicador &lt;= 10; multiplicador++) {
+    document.getElementById("resultado").textContent += `${numero} x ${multiplicador} = ${numero * multiplicador}\n`;
 }</code></pre>
                 </details>
             </li>
@@ -161,14 +170,14 @@ for (let multiplicador = 1; multiplicador &lt;= 10; multiplicador++) {
                 <p class="conceito">Pratique: repetição e acumulador.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const limite = Number(prompt("Digite um número inteiro positivo:"));
-let soma = 0;
+                    <pre><code>var limite = Number(prompt("Digite um número inteiro positivo:"));
+var soma = 0;
 
-for (let numero = 1; numero &lt;= limite; numero++) {
+for (var numero = 1; numero &lt;= limite; numero++) {
     soma += numero;
 }
 
-console.log(`A soma de 1 até ${limite} é ${soma}.`);</code></pre>
+document.getElementById("resultado").textContent = `A soma de 1 até ${limite} é ${soma}.`;</code></pre>
                 </details>
             </li>
             <li>
@@ -177,10 +186,10 @@ console.log(`A soma de 1 até ${limite} é ${soma}.`);</code></pre>
                 <p class="conceito">Pratique: repetição e decremento.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const inicio = Number(prompt("Começar a contagem em qual número?"));
+                    <pre><code>var inicio = Number(prompt("Começar a contagem em qual número?"));
 
-for (let numero = inicio; numero &gt;= 0; numero--) {
-    console.log(numero);
+for (var numero = inicio; numero &gt;= 0; numero--) {
+    document.getElementById("resultado").textContent += `${numero}\n`;
 }</code></pre>
                 </details>
             </li>
@@ -190,26 +199,23 @@ for (let numero = inicio; numero &gt;= 0; numero--) {
                 <p class="conceito">Pratique: repetição e condições.</p>
                 <details class="solucao">
                     <summary>Ver solução</summary>
-                    <pre><code>const numeroSecreto = Math.floor(Math.random() * 10) + 1;
-let palpite = Number(prompt("Adivinhe um número de 1 a 10:"));
+                    <pre><code>var numeroSecreto = Math.floor(Math.random() * 10) + 1;
+var palpite = Number(prompt("Adivinhe um número de 1 a 10:"));
 
 while (palpite !== numeroSecreto) {
     if (palpite &lt; numeroSecreto) {
-        console.log("O número secreto é maior.");
+        palpite = Number(prompt("O número secreto é maior. Tente novamente:"));
     } else {
-        console.log("O número secreto é menor.");
+        palpite = Number(prompt("O número secreto é menor. Tente novamente:"));
     }
-
-    palpite = Number(prompt("Tente novamente:"));
 }
 
-console.log("Acertou!");</code></pre>
+document.getElementById("resultado").textContent = "Acertou!";</code></pre>
                 </details>
             </li>
         </ol>
     </main>
+    <script src="pratica.js"></script>
 </body>
-
-<script src="pratica.js"></script>
 
 </html>
