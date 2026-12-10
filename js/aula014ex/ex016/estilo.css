@@ -19,6 +19,23 @@ section{
     box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.527);
 }
 
+input[type="number"]{
+    width: 100px;
+}
+
+#contar{
+    display: block;
+    margin-top: 10px;
+}
+
+#resultado{
+    margin: 10px auto 0;
+}
+
+.item{
+    margin-top:10px;
+}
+
 footer{
     color: white;
     text-align: center;
