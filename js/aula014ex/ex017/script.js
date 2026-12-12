@@ -10,9 +10,9 @@ botaoGerar.addEventListener('click', function(){
     var numero = Number(campoNumero.value)
     listaTabuada.innerHTML = ''
     for (var contador = 1; contador <= 10; contador++)  {
-    var item = document.createElement('option')
-    item.text = numero + ' x ' + contador + ' = ' + numero * contador
-    listaTabuada.appendChild(item)
+        var item = document.createElement('option')
+        item.text = numero + ' x ' + contador + ' = ' + numero * contador
+        listaTabuada.appendChild(item)
 }
 })
 
