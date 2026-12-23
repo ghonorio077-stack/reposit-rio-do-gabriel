@@ -1,0 +1,12 @@
+[
+    {
+        "nome": "Gabriel",
+        "idade": "14",
+        "esta_trabalhando": true,
+        "detalhes_profissao":{
+            "profissao": "Software Engineer",
+            "empresa": "Empresa X"
+        },
+        "hobbies": ["Programar", "Correr", "Ler"]
+    }
+]
