@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <p class="logo">MYPROJECT</p>
+
+    <nav class="items-menu">
+      <p>Home</p>
+      <p>Serviços</p>
+      <p>Portfólio</p>
+      <p>Contato</p>
+    </nav>
+
+    <div class="logout">
+      <p id="Login">Login</p>
+    </div>
+  </header>
+
+  <main class="container-form">
+    <p class="titulo">DIGITE O SEU NOME</p>
+
+    <div class="input-area">
+      <input type="text" placeholder="Nome" id="nome-usuario"/>
+    </div>
+
+    <div class="termos-area">
+      <input id="lembrar" type="checkbox" />
+      <label for="lembrar">Lembrar do meu nome</label>
+    </div>
+
+    <button type="button" onclick="getName()">Confirmar</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
