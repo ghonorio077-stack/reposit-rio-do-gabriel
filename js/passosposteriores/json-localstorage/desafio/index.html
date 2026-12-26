@@ -3,11 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mini-desafio: Lista de Estudos Persistente</title>
+  <title>Lista de Afazeres</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Lista de Estudos (localStorage)</h1>
-  <p>Abra o DevTools (F12) e vá em <strong>Console</strong> e <strong>Application → Local storage</strong>.</p>
+  <div class="container">
+    <h1>Lista de Afazeres</h1>
+    <p id="resultado">0 itens • 0 min</p>
+
+    <form id="form-afazer">
+      <input id="input-afazer" type="text" placeholder="Nome do afazer" required />
+      <input id="input-minutos" type="number" placeholder="Minutos" min="1" required />
+      <button id="add" type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista"></ul>
+  </div>
 
   <script src="script.js"></script>
 </body>
